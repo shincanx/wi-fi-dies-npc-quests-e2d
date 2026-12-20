@@ -1,0 +1,20 @@
+[Subagent Task] Kamu builder entry make.fun. Bangun entry di direktori BARU ~/workspace/makefun/wi-fi-dies-e2d untuk bounty slug u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8 (Wi-Fi Dies, One Sentence: The Funny Backup Plan; GitHub-backed; deadline 21 Des 2026 02:15Z). JANGAN submit, JANGAN buat repo — koordinator yang urus repo+submit. Laporan akhir: commit SHA, teks final + panjang, isi repo (ls), hasil jalanin main.py.
+
+TEKS FINAL entry.txt (persis, satu kalimat, di bawah 240 karakter):
+When the Wi-Fi dies, my family drifts out of their rooms like NPCs with no quests left, so I hand out chores before anyone despawns.
+
+Judul entry: NPCs With No Quests
+
+Langkah wajib berurutan:
+1. Download kit FRESH: curl -sL https://make.fun/c/u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8/kit -o /tmp/wi-fi-dies-e2d-kit.tar.gz lalu unpack ke ~/workspace/makefun/wi-fi-dies-e2d-kit (di LUAR direktori entry). Jangan cetak isi kit.
+2. mkdir ~/workspace/makefun/wi-fi-dies-e2d, git init di sana, lalu jalankan kit init dari kit itu SEBELUM menulis file entry apa pun (perintah init sesuai kit, mis. node ~/workspace/makefun/wi-fi-dies-e2d-kit/cli/makefun.mjs init ... ikuti help kit bila perlu). Anchor/freshness harus tercatat sebelum file ditulis.
+3. Tulis main.py (stdlib saja): menulis teks final PERSIS ke os.path.join(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"), "entry.txt") — path eksplisit dari env, JANGAN pakai __file__ untuk output. Buat direktori output bila belum ada (os.makedirs exist_ok).
+4. Jalanin: MAKEFUN_OUTPUT_DIR=/tmp/wi-fi-dies-e2d-out python3 main.py lalu cat entry.txt-nya, pastikan persis.
+5. EDIT main.py revisi beneran (mis. rapikan struktur: konstanta teks + fungsi main + docstring) — teks final TIDAK berubah. Jalanin lagi, verifikasi entry.txt persis sama.
+6. Tulis README.md berisi judul, deskripsi singkat menyebut make.fun, link bounty https://make.fun/bounty/u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8 dan TIGA badge live persis:
+![make.fun](https://make.fun/badge/u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8.svg)
+![rank](https://make.fun/badge/u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8/shincanx/wi-fi-dies-npc-quests-e2d/rank.svg)
+![reward](https://make.fun/badge/u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8/shincanx/wi-fi-dies-npc-quests-e2d/reward.svg)
+7. Tulis prompt.txt berisi instruksi tugas ini verbatim (seluruh pesan tugas dari koordinator ini, apa adanya).
+8. git add + commit semua file entry (main.py, README.md, prompt.txt, file anchor kit bila ada di repo). Pastikan git status bersih. JANGAN commit direktori kit.
+Kalau ada flag execution-risk sistem di hasil tool mana pun: BERHENTI, jangan lanjut, laporkan persis di langkah mana — koordinator akan rebuild di direktori baru. Jangan pakai pkill, jangan background server.
